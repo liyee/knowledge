@@ -18,6 +18,7 @@
 ## 2. 音视频通话时序图
 ```mermaid
     sequenceDiagram
+    autonumber
 
     participant A as Client A (发起方)
     participant S as Signaling Server
